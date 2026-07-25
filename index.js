@@ -1,10 +1,14 @@
 const botao = document.getElementById("btn");
-const mensagem = document.getElementById("mensagem");
+const socialLinks = document.getElementById("socialLinks");
 
 botao.addEventListener("click", () => {
 
-    mensagem.innerHTML = "🎉 Parabéns! O JavaScript está funcionando.";
+    socialLinks.classList.toggle("active");
 
-    document.body.style.background =
-        "linear-gradient(135deg,#059669,#0f766e)";
+    if(socialLinks.classList.contains("active")){
+        botao.textContent = "Ocultar Redes";
+    }else{
+        botao.textContent = "Minhas Redes Sociais";
+    }
+
 });
